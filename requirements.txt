@@ -1,0 +1,5 @@
+# Pinned exactly. An unpinned range once resolved across a FastMCP 2.x -> 3.x
+# major boundary that changed the FastMCP constructor signature and broke
+# every image build that day. Pin your majors.
+fastmcp==3.4.5
+httpx==0.28.1
