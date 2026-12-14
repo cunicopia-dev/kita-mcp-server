@@ -95,3 +95,10 @@ Two shapes cover almost everything: `hello` (no backend dependency) and
 - **Errors are agent-readable.** 4xx bodies pass through (caller caused it,
   detail helps self-correction); bodies truncate at 500 chars so failures
   don't burn context.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+If you build on kita-mcp-server, keep the NOTICE with your copy.
+
+kita-mcp-server is part of [kita](https://github.com/cunicopia-dev/kita), a kit of small parts for building micro-SaaS.
