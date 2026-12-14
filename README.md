@@ -2,7 +2,7 @@
 
 A generic [FastMCP](https://github.com/jlowin/fastmcp) resource server over any
 REST backend, served on streamable HTTP. Part of the
-[kita](https://github.com/cunicopia-dev) fleet — Keith's Information
+[kita](https://github.com/cunicopia-dev/kita) fleet — Keith's Information
 Technology Architecture, the micro-SaaS framework.
 
 Give it a backend base URL and it gives agents tools: per-request credential
